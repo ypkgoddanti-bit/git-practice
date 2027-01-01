@@ -1,2 +1,12 @@
-#Git Practice
-This repository is for practising Git and Github.
+# Git Practice
+
+This repository is created for Experiment 7.
+
+## About
+Learning Git and GitHub basics.
+
+## Student
+Name: Yaswanth
+
+## Experiment
+GitHub Essentials
